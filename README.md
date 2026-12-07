@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aziziq0201/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/aziziq0201/LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/aziziq0201/LeetCode/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/aziziq0201/LeetCode/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/aziziq0201/LeetCode/tree/master/0877-stone-game) |
 | [1480-running-sum-of-1d-array](https://github.com/aziziq0201/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/aziziq0201/LeetCode/tree/master/1512-number-of-good-pairs) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aziziq0201/LeetCode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aziziq0201/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/aziziq0201/LeetCode/tree/master/0278-first-bad-version) |
+| [0704-binary-search](https://github.com/aziziq0201/LeetCode/tree/master/0704-binary-search) |
 ## Linked List
 |  |
 | ------- |
